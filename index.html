@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="Login.html">Login</a>
+        <a href="index.html">Home</a>
+        <a href="subject.html">Subjects</a>
+        <a href="dates.html">Important Dates</a>
+        <a href="notes.html">Notes</a>
+    </nav>
+    <div class="container">
+    <h1>My College Info Book</h1>
+    <img src="https://ik.imagekit.io/syustaging/SYU_PREPROD/image_1734687150708_A8vbRMTfo.webp?tr=w-3840" alt="College information" class="home-image">
+    <p>
+        My College Info Book is a simple project created as a part of 
+        BCA 4th semester. This project is designed to store and organize basic College
+        - related information in one place.
+    </p>
+    <p>
+        Using this website, a student can easily view subject details,
+        check important college dates and save personal notes.
+        The main purpose of this project is to reduce manual work and keep all important
+        acedmic information organized.
+    </p>
+    </div>
+    <script>
+        if(localStorage.getItem("login")
+         !== "true") {
+        window.location.href="Login.html"
+        }
+    </script>
+    <button onclick="logout()">Logout</button>
+</body>
+</html>
